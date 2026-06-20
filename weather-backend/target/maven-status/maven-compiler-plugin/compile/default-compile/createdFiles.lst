@@ -1,0 +1,8 @@
+com\weatherapp\backend\dto\WeatherData.class
+com\weatherapp\backend\BackendApplication.class
+com\weatherapp\backend\controller\WeatherController.class
+com\weatherapp\backend\model\SearchHistory.class
+com\weatherapp\backend\service\WeatherService.class
+com\weatherapp\backend\repository\SearchHistoryRepository.class
+com\weatherapp\backend\dto\ForecastEntry.class
+com\weatherapp\backend\dto\ForecastData.class
